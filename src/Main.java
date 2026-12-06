@@ -23,7 +23,7 @@ public class Main {
                 System.out.println("Invalid coffee choice. Please input a valid number.");
                 System.exit(0);
         }
-        System.out.print("How many addons?");
+        System.out.print("How many addons? ");
         addon = scn.nextInt();
         while(addon>0){
             System.out.println("[1] Sugar");
